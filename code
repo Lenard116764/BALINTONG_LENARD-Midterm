@@ -1,0 +1,37 @@
+const students = [
+  { name: "Ruz", age: 21, course: "IT", score: 80 },
+  { name: "Mika", age: 22, course: "CS", score: 85 },
+  { name: "Liam", age: 20, course: "IS", score: 90 }
+];
+
+const extraNames = ["Kaye", "Drew", "Chloe"];
+
+const studentInfo = { id: 1, section: "BSIT-3A" };
+const extraInfo = { semester: "1st", schoolYear: "2025-2026" };
+
+let updatedScores = [];
+for (let i = 0; i < students.length; i++) {
+  updatedScores.push(students[i].score + 10);
+}
+console.log("Updated Scores:", updatedScores);
+
+let firstStudent = students[0];
+let name = firstStudent.name;
+let age = firstStudent.age;
+let course = firstStudent.course;
+
+console.log("Name:", name);
+console.log("Age:", age);
+console.log("Course:", course);
+
+let studentNames = [students[0].name, students[1].name, students[2].name];
+let combinedNames = studentNames.concat(extraNames);
+console.log("Combined Names:", combinedNames);
+
+let mergedObject = {
+  id: studentInfo.id,
+  section: studentInfo.section,
+  semester: extraInfo.semester,
+  schoolYear: extraInfo.schoolYear
+};
+console.log("Merged Object:", mergedObject);
